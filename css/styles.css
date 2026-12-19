@@ -14,7 +14,7 @@ h1 {
 }
 
 h2 {
-  font-family: "Montserrat", Arial, Helvetica, sans-serif;
+  font-family: "Montserrat", Arial, Helvetica, sans-sexrif;
   font-weight: 500;
   text-transform: uppercase;
   color: #0676a2;
@@ -25,6 +25,10 @@ h2 {
 h3 {
   font-family: "Montserrat", Arial, Helvetica, sans-serif;
   font-weight: 300;
+}
+
+a:hover, a:focus {
+  text-decoration: none;
 }
 
 .gen-btn,
@@ -123,7 +127,14 @@ header {
 }
 
 .lead {
-  width: 95%;
+  // width: 95%;
+  max-width: 47.35rem;
+}
+
+@media screen and (min-width: 47.35rem) {
+  .lead {
+    text-align: center;
+  }
 }
 
 .dropdown-menu {
@@ -192,6 +203,10 @@ header {
   background-color: #01a3c7;
   border-color: #01a3c7;
 }
+
+.speaker-bio-txt p:not(.subhead) {
+    max-width: 65ch;
+  }
 
 /* SCHEDULE */
 .schedule-day {
@@ -321,6 +336,10 @@ footer {
 
   .sponsor-img {
     height: 100px;
+  }
+
+  .speaker-bio-txt a:hover, .speaker-bio-txt a:focus {
+    text-decoration: none !important;
   }
 
   /* .leading-text {
